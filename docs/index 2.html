@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title></title>
+    <link rel="stylesheet" type="text/css" href="home.css" />
+    <link rel="icon" type="image/svg+xml" href="">
+    <meta name="description" content="" />
+    <meta name="author" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  </head>
+
+  <body>
+    <div style="text-align: center">
+      <br />
+      <h2>Welcome</h2>
+
+      <h4>
+        Hi! This is our office. Come on in.
+      </h4>
+      <p>
+      You can click on stuff you see in the picture below to:
+        <br>-
+        <br>-
+        <br>-
+        <br>Oh, and don't forget to say...
+    </p>
+      <p></p>
+
+      <!--
+        HERO SECTIONS
+        =============
+        Five full-width bands that alternate image-left / image-right.
+        For each one:
+          - Set the image in the style attribute: --hero-img: url('images/yourfile.jpg')
+            (until a real image loads, a palette gradient shows instead)
+          - Change the title in <h3 class="hero-title">
+          - Replace the blurb and links in .hero-body. Drop gifs or small
+            images in there too, e.g.
+            <img class="hero-gif" src="images/yourgif.gif" alt="">
+        Add class "flip" to a section to put its image on the right.
+      -->
+      <div class="hero-stack">
+      <section class="hero">
+        <div class="hero-img" style="--hero-img: url('images/hero1.jpg');">
+          <h3 class="hero-title">Section One</h3>
+        </div>
+        <div class="hero-body">
+          <p>A short blurb about this section goes here.</p>
+          <ul class="hero-links">
+          <li><a href="#">Page link one</a> &mdash; <span>what you will find there</span></li>
+          <li><a href="#">Page link two</a> &mdash; <span>what you will find there</span></li>
+          </ul>
+        </div>
+      </section>
+      <section class="hero flip">
+        <div class="hero-img" style="--hero-img: url('images/hero2.jpg');">
+          <h3 class="hero-title">Section Two</h3>
+        </div>
+        <div class="hero-body">
+          <p>A short blurb about this section goes here.</p>
+          <ul class="hero-links">
+          <li><a href="#">Page link one</a> &mdash; <span>what you will find there</span></li>
+          <li><a href="#">Page link two</a> &mdash; <span>what you will find there</span></li>
+          </ul>
+        </div>
+      </section>
+      <section class="hero">
+        <div class="hero-img" style="--hero-img: url('images/hero3.jpg');">
+          <h3 class="hero-title">Section Three</h3>
+        </div>
+        <div class="hero-body">
+          <p>A short blurb about this section goes here.</p>
+          <ul class="hero-links">
+          <li><a href="#">Page link one</a> &mdash; <span>what you will find there</span></li>
+          <li><a href="#">Page link two</a> &mdash; <span>what you will find there</span></li>
+          </ul>
+        </div>
+      </section>
+      <section class="hero flip">
+        <div class="hero-img" style="--hero-img: url('images/hero4.jpg');">
+          <h3 class="hero-title">Section Four</h3>
+        </div>
+        <div class="hero-body">
+          <p>A short blurb about this section goes here.</p>
+          <ul class="hero-links">
+          <li><a href="#">Page link one</a> &mdash; <span>what you will find there</span></li>
+          <li><a href="#">Page link two</a> &mdash; <span>what you will find there</span></li>
+          </ul>
+        </div>
+      </section>
+      <section class="hero">
+        <div class="hero-img" style="--hero-img: url('images/hero5.jpg');">
+          <h3 class="hero-title">Section Five</h3>
+        </div>
+        <div class="hero-body">
+          <p>A short blurb about this section goes here.</p>
+          <ul class="hero-links">
+          <li><a href="#">Page link one</a> &mdash; <span>what you will find there</span></li>
+          <li><a href="#">Page link two</a> &mdash; <span>what you will find there</span></li>
+          </ul>
+        </div>
+      </section>
+      </div>
+
+      <!--
+        RESPONSIVE IMAGE MAP
+        =====================
+        This replaces the old <img usemap> + <map>/<area> combo. The <area>
+        coords never scaled with the image, which is why your hotspots lined
+        up on desktop but drifted on mobile.
+
+        Fix: the polygons live in an SVG layered exactly on top of the image.
+        SVG coordinates are defined in a "viewBox" — a virtual coordinate
+        space that gets stretched/squeezed to fit whatever size the SVG is
+        actually rendered at. Because both the <img> and the <svg> sit in the
+        same wrapper and both scale to 100% of it, the polygons track the
+        image at every screen size automatically. No JS, no resize listeners.
+
+        IMPORTANT: viewBox="0 0 909 808" assumes your homegif's native pixel
+        size is 909x808 (that's what your CSS max-width/max-height implied).
+        If the real file is a different size, change ONLY the two numbers
+        after "0 0" in the viewBox below to your image's actual native
+        width and height, in that order. Everything else keeps working.
+
+        Each hotspot below is commented with which original <area> it came
+        from and its original href, so you can drop your real links back in
+        (I've placeholder'd them as "#").
+      -->
+      <div class="imgmap-wrap">
+        <img src="" alt="Home Image" class="imgmap-img">
+        <svg class="imgmap-svg" viewBox="0 0 909 808" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- area 1 (original href="") -->
+          <a href="#" xlink:href="#" class="hotspot" aria-label="Hotspot 1">
+            <polygon points="245,641 479,624 567,630 646,711 518,763 297,750" />
+          </a>
+          <!-- area 2 (original href="") -->
+          <a href="#" xlink:href="#" class="hotspot" aria-label="Hotspot 2">
+            <polygon points="675,704 675,737 644,751 644,788 810,778 810,755 770,737 711,705" />
+          </a>
+          <!-- area 3 (original href="...html") -->
+          <a href="#" xlink:href="#" class="hotspot" aria-label="Hotspot 3">
+            <polygon points="25,203 263,203 263,401 257,415 256,462 222,462 209,454 175,455 145,458 104,461 25,465 25,230" />
+          </a>
+          <!-- area 4 (original href="...html") -->
+          <a href="#" xlink:href="#" class="hotspot" aria-label="Hotspot 4">
+            <polygon points="142,477 142,507 140,521 142,550 125,583 140,588 156,582 172,587 193,586 196,578 193,552 192,524 198,507 200,483 195,468 177,466" />
+          </a>
+          <!-- area 5 (original href="") -->
+          <a href="#" xlink:href="#" class="hotspot" aria-label="Hotspot 5">
+            <polygon points="628,107 821,107 810,392 710,392 688,443 623,443 621,302 621,199" />
+          </a>
+          <!-- area 6 (original href="", target="_blank") -->
+          <a href="#" xlink:href="#" target="_blank" class="hotspot" aria-label="Hotspot 6">
+            <polygon points="93,619 205,606 228,697 106,713" />
+          </a>
+          <!-- area 7 (original href="...html") -->
+          <a href="#" xlink:href="#" class="hotspot" aria-label="Hotspot 7">
+            <polygon points="714,400 794,397 879,422 879,724 843,755 591,645 640,615 644,585 686,573 686,560 665,546 682,492" />
+          </a>
+        </svg>
+      </div>
+
+      <br />
+      <div>
+        <table>
+          <tr>
+            <td>
+              <img src="" alt="RealPlayer GIF">
+
+            <td>
+              <a href="bio/vid.html">
+              Video welcome</a> from <br />
+              E...
+            </td>
+          </tr>
+        </table>
+      </div>
+      <p></p>
+      <div class="welcome">
+        (1MB, requires
+        <a href="#welcome">RealPlayer for Mac or Windows</a> -w...-)
+      </div>
+      <hr />
+      <p></p>
+    </div>
+
+
+    <p></p>
+
+    <!--
+      RETRO SITE NAVIGATION
+      =====================
+      Replaces the empty <table> sitemap. No <marquee>, <blink>, or other
+      dead tags — the ticker and blinking "NEW" badges below are done with
+      CSS animation so they still run in modern browsers, but they read
+      exactly like the real thing.
+
+      Structure: swap the placeholder link text/hrefs in each .navtile for
+      your real pages. Add or remove .navtile elements freely — the grid
+      reflows on its own. Same for the ticker text and the badge row.
+    -->
+    <div class="retro-nav">
+
+      <div class="ticker-bar">
+        <div class="ticker-track">
+          <span>*** WELCOME TO THE SITE *** BEST VIEWED AT ANY SIZE, ANY DEVICE, ANY TIME ***&nbsp;</span>
+          <span>*** DROP US A LINE IN THE GUESTBOOK *** MORE UPDATES COMING SOON ***&nbsp;</span>
+          <!-- duplicate for seamless loop -->
+          <span>*** WELCOME TO THE SITE *** BEST VIEWED AT ANY SIZE, ANY DEVICE, ANY TIME ***&nbsp;</span>
+          <span>*** DROP US A LINE IN THE GUESTBOOK *** MORE UPDATES COMING SOON ***&nbsp;</span>
+        </div>
+      </div>
+
+      <h3 class="retro-heading">&raquo; Site Map &laquo;</h3>
+
+      <div class="navgrid">
+
+        <div class="navcol">
+          <h5 class="navcol-title">Explore</h5>
+          <a class="navtile" href="#">Home</a>
+          <a class="navtile" href="#">About Us</a>
+          <a class="navtile" href="#">Gallery</a>
+          <a class="navtile" href="#">Bio <span class="tag-new">NEW</span></a>
+        </div>
+
+        <div class="navcol">
+          <h5 class="navcol-title">Connect</h5>
+          <a class="navtile" href="#">Contact</a>
+          <a class="navtile" href="#" target="_blank">Guestbook</a>
+          <a class="navtile" href="#">Mailing List</a>
+        </div>
+
+        <div class="navcol">
+          <h5 class="navcol-title">Extras</h5>
+          <a class="navtile" href="#">Downloads</a>
+          <a class="navtile" href="#">Links Page</a>
+          <a class="navtile" href="#">Awards <span class="tag-new">NEW</span></a>
+        </div>
+
+      </div>
+
+      <div class="badge-row">
+        <div class="badge">Best viewed<br>at any size</div>
+        <div class="badge">Hits:
+          <span class="counter">
+            <span>0</span><span>0</span><span>4</span><span>2</span><span>7</span>
+          </span>
+        </div>
+        <div class="badge blink">Under construction</div>
+      </div>
+
+    </div>
+
+    <hr />
+
+    <div style="text-align: center">
+      &copy; 2026<a href="...html"> E...</a
+      ><br />
+      Designed and Maintained by
+      <a href="" >A...</a><br />
+      Last updated...<br />
+      <a href="" target="_blank"
+        >DM the Webmaster</a
+      >
+
+    </div>
+    <p></p>
+    <div style="text-align: center">
+      This site is sponsored by the
+      <a href="crt/mwca.html">...Association</a>
+      <p>
+        <img src=""
+                />
+      </p>
+    </div>
+  </body>
+</html>
