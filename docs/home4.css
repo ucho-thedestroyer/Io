@@ -308,7 +308,7 @@ h4 {
   width: 190px;
   max-width: 26vw;
   height: auto;
-  aspect-ratio: 190 / 300;
+  aspect-ratio: 360 / 410;
   object-fit: contain; /* shows the whole PNG, never crops it */
 }
 
