@@ -200,7 +200,7 @@ color: #FFF; /* bright yellow like menu items */
   position: relative;
   width: 632px;   /* Match your PNG's real width */
   height: 480px;  /* Match your PNG's real height */
-  background: url('https://bafkreih224i5kegnmlkb3pyvn2z5wx3pkwbbf5pfgk7ywcri3eb54mupeq.ipfs.w3s.link/') no-repeat center center;  /* browser PNG */
+  background: url('https://amethyst-advanced-leopon-155.mypinata.cloud/ipfs/bafkreih224i5kegnmlkb3pyvn2z5wx3pkwbbf5pfgk7ywcri3eb54mupeq') no-repeat center center;  /* browser PNG */
   background-size: contain;
   margin: 20px auto;
 }
