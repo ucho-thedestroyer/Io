@@ -329,7 +329,7 @@ document.getElementById('hotspot-power').addEventListener('click', () => {
   tvOffOverlay.style.opacity    = 1;
   tvOffOverlay.style.transition = 'opacity 900ms linear';
   runFlicker(700);
-  setTimeout(() => { window.location.href = 'https://thesenoises.online'; }, 950);
+  setTimeout(() => { window.location.href = 'https://thesenoises.site'; }, 950);
 });
 
 /* ── RANDOM FLICKER ──────────────────────────── */
