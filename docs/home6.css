@@ -335,7 +335,7 @@ body {
 .hero {
   display: grid;
   grid-template-columns: 5fr 7fr;
-  min-height: clamp(270px, calc(24vw + 100px), 360px);
+  min-height: clamp(300px, calc(28vw + 100px), 380px);
   background: var(--panel-bg);
 }
 
@@ -452,7 +452,7 @@ body {
   .hero-img,
   .hero.flip .hero-img {
     order: 0;
-    min-height: 220px;
+    min-height: 240px;
     justify-content: center;
     text-align: center;
     padding: 0;
