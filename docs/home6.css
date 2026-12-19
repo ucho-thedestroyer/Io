@@ -159,7 +159,7 @@ h4 {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .ticker-track { animation-duration: 90s; }
+  .ticker-track { animation: none; }
 }
 
 /* --- section heading --- */
@@ -473,22 +473,21 @@ body {
   }
 }
 
-/* quiet divider: etched lines with a small static ornament in the middle */
+/* slim divider: two etched lines with a strip of the hero checkerboard between */
 .divider90 {
-  display: flex;
-  align-items: center;
-  gap: 0.75em;
   max-width: 909px;
-  margin: 1.2em auto;
+  margin: 0.9em auto;
 }
 
 .divider90 .hr90 {
-  flex: 1;
   margin: 0;
 }
 
-.divider90 span {
-  color: var(--teal-accent);
-  font-size: 0.8em;
-  letter-spacing: 0.4em;
+.divider-pair hr {
+  margin: 0;
+}
+
+.divider-tile {
+  height: 16px; /* two rows of 8px squares; change for a thinner or thicker strip */
+  background: repeating-conic-gradient(#6e2f2c 0% 25%, #4d2220 0% 50%) 0 0 / 16px 16px;
 }
