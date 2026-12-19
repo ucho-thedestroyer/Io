@@ -159,7 +159,7 @@ h4 {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .ticker-track { animation: none; }
+  .ticker-track { animation-duration: 90s; }
 }
 
 /* --- section heading --- */
