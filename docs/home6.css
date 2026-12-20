@@ -488,6 +488,6 @@ body {
 }
 
 .divider-tile {
-  height: 8px; /* two rows of 8px squares; change for a thinner or thicker strip */
-  background: repeating-conic-gradient(#6e2f2c 0% 25%, #4d2220 0% 50%) 0 0 / 6px 6px;
+  height: 5px; /* two rows of 8px squares; change for a thinner or thicker strip */
+  background: repeating-conic-gradient(#6e2f2c 0% 25%, #4d2220 0% 50%) 0 0 / 2px 2px;
 }
